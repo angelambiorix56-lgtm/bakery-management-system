@@ -1,0 +1,9 @@
+# Carpetas que Visual Studio y dotnet generan solos (no se suben al repositorio)
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+launchSettings.json.bak
+TestResults/

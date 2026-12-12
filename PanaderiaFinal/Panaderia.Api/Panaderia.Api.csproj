@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- Hace visibles los atributos de los controladores ([ApiController], [HttpGet]...) sin escribir using en el código. -->
+  <ItemGroup>
+    <Using Include="Microsoft.AspNetCore.Mvc" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Panaderia.Compartido\Panaderia.Compartido.csproj" />
+    <ProjectReference Include="..\Panaderia.Entidades\Panaderia.Entidades.csproj" />
+    <ProjectReference Include="..\Panaderia.Datos\Panaderia.Datos.csproj" />
+    <ProjectReference Include="..\Panaderia.Negocio\Panaderia.Negocio.csproj" />
+  </ItemGroup>
+
+</Project>
